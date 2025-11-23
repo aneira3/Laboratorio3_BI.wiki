@@ -1,5 +1,5 @@
 # Entregables Laboratorio 4 – BI
-Estudiante 1 – Esteban Castelblanco (202214942)
+## Entregables Estudiante 1 – Esteban Castelblanco (202214942)
 
 Plantilla de Diseño ETL
 [PlantillaDiseñoETL.xlsx](https://github.com/aneira3/Laboratorio3_BI/blob/main/PlantillaDisen%CC%83oETL.xlsx)
@@ -7,7 +7,7 @@ Plantilla de Diseño ETL
 Perfilamiento de Recetas
 [PerfilamientoRecetas.pdf](https://github.com/aneira3/Laboratorio3_BI/blob/main/PerfilamientoRecetas.pdf)
 
-Estudiante 2 – Andrés Neira (202123126)
+## Entregables Estudiante 2 – Andrés Neira (202123126)
 
 Proceso de Ejecución del Pipeline
 [ProcesoDeEjecucion.pdf](https://github.com/aneira3/Laboratorio3_BI/blob/main/ProcesoDeEjecucion.pdf)
@@ -18,7 +18,7 @@ Diagrama de Bloques del Proceso ETL
 Archivo del Pipeline (JSON)
 [ETLlab4-cdap-data-pipeline.json](https://github.com/aneira3/Laboratorio3_BI/blob/main/ETLlab4-cdap-data-pipeline.json)
 
-Estudiante 3 – Daniel Stiven Roa Uribe (202215803)
+## Entregables Estudiante 3 – Daniel Stiven Roa Uribe (202215803)
 
 Descripción del Proceso ETL
 [DescripcionProcesoETL.pdf](https://github.com/aneira3/Laboratorio3_BI/blob/main/DescripcionProcesoETL.pdf)
@@ -26,7 +26,7 @@ Descripción del Proceso ETL
 Modelo Multidimensional
 [ModeloMultidimensional.pdf](https://github.com/aneira3/Laboratorio3_BI/blob/main/ModeloMultidimensional.pdf)
 
-Otros entregables
+## Otros entregables
 Video de ejecución del pipeline
 
 [VideoLab3BI.mp4](https://github.com/aneira3/Laboratorio3_BI/blob/main/VideoLab3BI.mp4)
