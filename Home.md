@@ -1,4 +1,4 @@
-# Entregables Laboratorio 4 – BI
+# Entregables Laboratorio 3 – BI
 ## Entregables Estudiante 1 – Esteban Castelblanco (202214942)
 
 ### Plantilla de Diseño ETL
